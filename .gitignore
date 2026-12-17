@@ -46,3 +46,10 @@ verseg/
 
 # Keep output/ (user wants output images pushed)
 !output/
+
+# revision experiments: large or regenerable outputs
+pipeline/runs/
+pipeline/runs_cam/
+pipeline/runs_*/
+pipeline/__pycache__/
+*.pt
